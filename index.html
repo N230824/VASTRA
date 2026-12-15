@@ -4,18 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VASTRA | Fashion & Elegance</title>
+
     <link rel="stylesheet" href="Style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <style>
+        .task-inline-note {
+            color: #D6AE72;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+    </style>
+
+    <script>
+        function showVastraNote() {
+            alert("Thank you for exploring VASTRA Fashion!");
+        }
+    </script>
+
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    
     <header class="header">
 
         <a href="#home" class="logo">
-            <img src="hero-model.jpeg"
-                 alt="VASTRA Logo">
+            <img src="hero-model.jpeg" alt="VASTRA Logo">
         </a>
 
         <nav class="navbar">
@@ -28,21 +51,20 @@
             <a href="#products">PRODUCTS</a>
             <a href="#pricing">PRICING</a>
             <a href="#find">FIND US</a>
-
+            <a href="#media">MEDIA</a>
         </nav>
+
         <div class="header-actions">
             <span id="cart-count">Cart (0)</span>
             <button id="theme-toggle" type="button">Dark Mode</button>
-
         </div>
 
     </header>
 
-
-    
     <section class="hero" id="home">
 
-        <div class="hero-content">
+        <div class="hero-content animate__animated animate__fadeIn">
+
             <p id="greeting"></p>
 
             <p class="subtitle">THE ART OF INDIAN FASHION</p>
@@ -51,9 +73,7 @@
 
             <h2>VASTRA COUTURE</h2>
 
-            <p>
-                Where Every Stitch Tells a Story
-            </p>
+            <p>Where Every Stitch Tells a Story</p>
 
             <a href="#collections" class="hero-btn">
                 EXPLORE COLLECTIONS
@@ -62,283 +82,446 @@
         </div>
 
     </section>
+
     <section class="about-section" id="about">
-        <h2>Our story</h2>
-        <p> VASTRA celebrates the beauty of Indian fashion .we offer elegant traditional and contemporary  
-            clothing with beatiful fabrics and craftsmanship
+
+        <h2>Our Story</h2>
+
+        <p>
+            VASTRA celebrates the beauty of Indian fashion. We offer elegant
+            traditional and contemporary clothing with beautiful fabrics
+            and craftsmanship.
         </p>
-        <h3>Why choose VASTRA?</h3>
+
+        <h3>Why Choose VASTRA?</h3>
+
         <ul>
-            <li>premium quality fabrics</li>
-            <li>unique traditional designs</li>
-            <li>elegant and comfortable styles</li>
+            <li>Premium quality fabrics</li>
+            <li>Unique traditional designs</li>
+            <li>Elegant and comfortable styles</li>
             <li>Customised fashion collections</li>
         </ul>
-        <h3>How it works</h3>
+
+        <h3>How It Works</h3>
+
         <ol>
-            <li> Explore our collections</li>
-            <li>select your favourite design</li>
-            <li>submit your enquiry</li>
+            <li>Explore our collections</li>
+            <li>Select your favourite design</li>
+            <li>Submit your enquiry</li>
         </ol>
 
     </section>
-   
 
-    
-<section class="collections" id="collections">
+    <section class="collections" id="collections">
 
-    <div class="collection-heading">
-        <p>EXPLORE OUR WORLD</p>
-        <h2>OUR COLLECTIONS</h2>
-    </div>
-
-    <div class="collection-gallery">
-
-        <div class="collection-card">
-            <img src="https://img.kwcdn.com/product/fancy/346c9df8-3933-4200-b012-df83f813d43e.jpg?imageView2/2/w/500/q/70/format/webp" alt="Evening Collection">
-            <h3>Evening Wear</h3>
+        <div class="collection-heading">
+            <p>EXPLORE OUR WORLD</p>
+            <h2>OUR COLLECTIONS</h2>
         </div>
 
-        <div class="collection-card">
-            <img src="https://cdn.shopify.com/s/files/1/0612/3670/7497/files/drbhsfrynjsty_beautiful_women_wearing_anarkali_suit_1c0b7355-9291-426a-9c03-e4e071bdc997_1024x1024.png?v=1674742110" alt="Traditional Collection">
-            <h3>Traditional Wear</h3>
+        <div class="collection-gallery">
+
+            <div class="collection-card">
+                <img src="https://img.kwcdn.com/product/fancy/346c9df8-3933-4200-b012-df83f813d43e.jpg?imageView2/2/w/500/q/70/format/webp" alt="Evening Collection">
+                <h3>Evening Wear</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="https://cdn.shopify.com/s/files/1/0612/3670/7497/files/drbhsfrynjsty_beautiful_women_wearing_anarkali_suit_1c0b7355-9291-426a-9c03-e4e071bdc997_1024x1024.png?v=1674742110" alt="Traditional Collection">
+                <h3>Traditional Wear</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="https://i.pinimg.com/736x/18/e0/9d/18e09d527385fb06b25a1e0557ce7029.jpg" alt="Fashion Patterns">
+                <h3>Patterns & Designs</h3>
+            </div>
+
+            <div class="collection-card">
+                <img src="https://mfoks.com/cdn/shop/files/UKP_3107_b45087f6-25a4-4cdd-a008-8aec52b6ed08.jpg?v=1776867163&width=800" alt="Luxury Fabrics">
+                <h3>Luxury Fabrics</h3>
+            </div>
+
         </div>
 
-        <div class="collection-card">
-            <img src="https://i.pinimg.com/736x/18/e0/9d/18e09d527385fb06b25a1e0557ce7029.jpg" alt="Fashion Patterns">
-            <h3>Patterns & Designs</h3>
+    </section>
+
+    <section class="patterns-section" id="patterns">
+
+        <div class="patterns-heading">
+            <p>THE BEAUTY OF INDIAN CRAFTSMANSHIP</p>
+            <h2>Patterns & Designs</h2>
+            <span>Artistry woven into every detail</span>
         </div>
 
-        <div class="collection-card">
-            <img src="https://mfoks.com/cdn/shop/files/UKP_3107_b45087f6-25a4-4cdd-a008-8aec52b6ed08.jpg?v=1776867163&width=800" alt="Luxury Fabrics">
-            <h3>Luxury Fabrics</h3>
+        <div class="patterns-gallery">
+
+            <div class="pattern-card">
+                <img src="https://i.pinimg.com/originals/7c/ac/58/7cac58c57d6e257621fdcd2fc238db9f.jpg" alt="Traditional Embroidery">
+                <h3>Embroidery</h3>
+            </div>
+
+            <div class="pattern-card">
+                <img src="https://static.vecteezy.com/system/resources/previews/022/172/769/original/ethnic-floral-seamless-pattern-colorful-background-abstract-traditional-folk-antique-tribal-graphic-line-texture-textile-fabric-indian-patterns-ornate-elegant-luxury-vintage-retro-style-vector.jpg" alt="Floral Patterns">
+                <h3>Floral Patterns</h3>
+            </div>
+
+            <div class="pattern-card">
+                <img src="https://www.shutterstock.com/image-vector/digital-seamless-pattern-block-print-260nw-2409284931.jpg" alt="Indian Block Prints">
+                <h3>Block Prints</h3>
+            </div>
+
+            <div class="pattern-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5d312e7ba9a094000148391d/2461c60f-bd59-4123-8e60-7ae80b6796e0/2021+Zari+1+image+1.jpg?format=1000w" alt="Zari Work">
+                <h3>Zari Work</h3>
+            </div>
+
         </div>
 
-    </div>
-
-</section>
-
-
-
-<section class="patterns-section" id="patterns">
-
-    <div class="patterns-heading">
-        <p>THE BEAUTY OF INDIAN CRAFTSMANSHIP</p>
-        <h2>Patterns & Designs</h2>
-        <span>Artistry woven into every detail</span>
-    </div>
-
-    <div class="patterns-gallery">
-
-        <div class="pattern-card">
-            <img src="https://i.pinimg.com/originals/7c/ac/58/7cac58c57d6e257621fdcd2fc238db9f.jpg" alt="Traditional Embroidery">
-            <h3>Embroidery</h3>
-        </div>
-
-        <div class="pattern-card">
-            <img src="https://static.vecteezy.com/system/resources/previews/022/172/769/original/ethnic-floral-seamless-pattern-colorful-background-abstract-traditional-folk-antique-tribal-graphic-line-texture-textile-fabric-indian-patterns-ornate-elegant-luxury-vintage-retro-style-vector.jpg" alt="Floral Patterns">
-            <h3>Floral Patterns</h3>
-        </div>
-
-        <div class="pattern-card">
-            <img src="https://www.shutterstock.com/image-vector/digital-seamless-pattern-block-print-260nw-2409284931.jpg" alt="Indian Block Prints">
-            <h3>Block Prints</h3>
-        </div>
-
-        <div class="pattern-card">
-            <img src="https://images.squarespace-cdn.com/content/v1/5d312e7ba9a094000148391d/2461c60f-bd59-4123-8e60-7ae80b6796e0/2021+Zari+1+image+1.jpg?format=1000w" alt="Zari Work">
-            <h3>Zari Work</h3>
-        </div>
-
-    </div>
-
-</section>
-    
-   
+    </section>
 
     <section class="fabrics-section" id="fabrics">
+
         <div class="fabrics-heading">
-        <h2>Our Fabrics</h2>
-        <p>Explore the beauty of luxurious fabrics.</p>
+            <h2>Our Fabrics</h2>
+            <p>Explore the beauty of luxurious fabrics.</p>
         </div>
+
         <div class="fabrics-gallery">
+
             <div class="fabrics-card">
                 <img src="https://shedesigner.in/cdn/shop/files/SDS_JH_002_19.png?v=1789319914" alt="Kalamkari">
                 <h3>Kalamkari</h3>
             </div>
+
             <div class="fabrics-card">
                 <img src="https://5.imimg.com/data5/SELLER/Default/2023/5/307935896/SF/VI/GB/61081456/tissue-fabrics-pure-chiffon-tissue-golden-zari-dyeable.jpeg" alt="Chiffon">
                 <h3>Chiffon</h3>
             </div>
+
             <div class="fabrics-card">
-                <img src="https://cdn.shopify.com/s/files/1/0220/5433/8656/files/Motifs_0007_DSC_0295_600x600.jpg?v=1654239623" alt="silk">
+                <img src="https://cdn.shopify.com/s/files/1/0220/5433/8656/files/Motifs_0007_DSC_0295_600x600.jpg?v=1654239623" alt="Silk">
                 <h3>Kanchipuram Silk</h3>
             </div>
+
             <div class="fabrics-card">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOMQg1meA5tWn2MXWE3AXilGKGjiTK_meeae9uP6cm8cHLrFfwaK2WmLv6&s=10" alt="Embroidery">
                 <h3>Net Embroidery</h3>
             </div>
-             
+
         </div>
+
     </section>
-     <section class="products-section" id="products">
 
-    <div class="products-heading">
-        <h2>Our Products</h2>
-        <p>Discover our exclusive fashion collection.</p>
-    </div>
+    <section class="products-section" id="products">
 
-    <div id="product-container" class="product-grid">
-        
-    </div>
+        <div class="products-heading">
+            <h2>Our Products</h2>
+            <p>Discover our exclusive fashion collection.</p>
+        </div>
 
-    <p id="cart-message"></p>
+        <div id="product-container" class="product-grid"></div>
 
-</section>
-<section class="pricing-section" id="pricing">
+        <p id="cart-message"></p>
 
-    <h2>Our Pricing</h2>
+    </section>
 
-    <table>
-        <caption>VASTRA Fashion Price List</caption>
+    <section class="pricing-section" id="pricing">
 
-        <thead>
-            <tr>
-                <th>Product</th>
-                <th>Category</th>
-                <th>Starting Price</th>
-            </tr>
-        </thead>
+        <h2>Our Pricing</h2>
 
-        <tbody>
-            <tr>
-                <td>Silk Saree</td>
-                <td>Traditional</td>
-                <td>₹2500</td>
-            </tr>
+        <table>
+            <caption>VASTRA Fashion Price List</caption>
 
-            <tr>
-                <td>Designer Kurti</td>
-                <td>Casual</td>
-                <td>₹1200</td>
-            </tr>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Starting Price</th>
+                </tr>
+            </thead>
 
-            <tr>
-                <td>Bridal Lehenga</td>
-                <td>Wedding</td>
-                <td>₹15000</td>
-            </tr>
-        </tbody>
-    </table>
+            <tbody>
+                <tr>
+                    <td>Silk Saree</td>
+                    <td>Traditional</td>
+                    <td>₹2500</td>
+                </tr>
 
-</section>
-<section class="find-section" id="find">
+                <tr>
+                    <td>Designer Kurti</td>
+                    <td>Casual</td>
+                    <td>₹1200</td>
+                </tr>
 
-    <h2>Find Us</h2>
+                <tr>
+                    <td>Bridal Lehenga</td>
+                    <td>Wedding</td>
+                    <td>₹15000</td>
+                </tr>
+            </tbody>
+        </table>
 
-    <p>Explore our location.</p>
+    </section>
 
-    <iframe
-        src="https://www.google.com/maps?q=Vizag&output=embed"
-        title="VASTRA location map"
-        width="100%"
-        height="350"
-        loading="lazy">
-    </iframe>
+    <section class="media-section" id="media">
 
-</section>
+        <div class="media-heading">
+            <p>EXPERIENCE THE WORLD OF VASTRA</p>
+            <h2>FASHION & MULTIMEDIA</h2>
+            <p>Discover our fashion inspiration through music and videos.</p>
+        </div>
+
+        <div class="media-container">
+
+            <div class="media-card">
+
+                <h3>
+                    <i class="fa-solid fa-music"></i>
+                    VASTRA Background Music
+                </h3>
+
+                <p>Enjoy music while exploring our fashion collections.</p>
+
+                <audio id="backgroundMusic" controls loop>
+                    <source src="vastra-theme.mp3" type="audio/mpeg">
+                    <source src="vastra-theme.ogg" type="audio/ogg">
+                    Your browser does not support the audio element.
+                </audio>
+
+                <button type="button" id="musicButton">
+                    <i class="fa-solid fa-play"></i>
+                    Music On
+                </button>
+
+            </div>
+
+            <div class="media-card">
+
+                <h3>
+                    <i class="fa-solid fa-video"></i>
+                    VASTRA Fashion Showcase
+                </h3>
+
+                <p>Explore the beauty of traditional and modern fashion.</p>
+
+                <video controls width="100%" poster="images/vastra-video-poster.jpg">
+
+                    <source src="videos/vastra-fashion-showcase.mp4" type="video/mp4">
+                    <source src="videos/vastra-fashion-showcase.webm" type="video/webm">
+
+                    Your browser does not support the video element.
+
+                </video>
+
+            </div>
+
+            <div class="media-card">
+
+                <h3>
+                    <i class="fa-brands fa-youtube"></i>
+                    Fashion Inspiration
+                </h3>
+
+                <p>Watch a fashion and styling video.</p>
+
+                <div class="video-frame">
+
+                    <iframe
+                        src="https://www.youtube.com/embed/VIDEO_ID"
+                        title="Indian Fashion and Styling Video"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="media-actions">
+
+            <button type="button" id="welcomeBtn">
+                <i class="fa-solid fa-heart"></i>
+                Welcome Message
+            </button>
+
+            <button type="button" id="preferenceBtn">
+                <i class="fa-solid fa-shirt"></i>
+                Tell Us Your Fashion Preference
+            </button>
+
+            <button type="button" onclick="showVastraNote()">
+                <i class="fa-solid fa-star"></i>
+                About VASTRA
+            </button>
+
+        </div>
+
+        <p id="preference-message" aria-live="polite"></p>
+
+        <p class="task-inline-note" style="letter-spacing: 2px;">
+            ELEGANCE IS WOVEN INTO EVERY THREAD.
+        </p>
+
+    </section>
+
+    <section class="find-section" id="find">
+
+        <h2>Find Us</h2>
+
+        <p>Explore our location.</p>
+
+        <iframe
+            src="https://www.google.com/maps?q=Vizag&output=embed"
+            title="VASTRA location map"
+            width="100%"
+            height="350"
+            loading="lazy">
+        </iframe>
+
+    </section>
+
     <section class="contact-section" id="contact">
 
-    <div class="contact-info">
-        <h1>Vastra</h1>
-        <h2>Let's Create Something Beautiful!</h2>
-        <p>Share your ideas and requirements with us.
-           We will bring your dream design to life.</p>
+        <div class="contact-info">
 
-        <h3>Contact Us</h3>
-        <p>Email:
-            <a href="mailto:VASTRA@gmail.com">
-                VASTRA@gmail.com
+            <h1>Vastra</h1>
+
+            <h2>Let's Create Something Beautiful!</h2>
+
+            <p>
+                Share your ideas and requirements with us.
+                We will bring your dream design to life.
+            </p>
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                Email:
+                <a href="mailto:VASTRA@gmail.com">VASTRA@gmail.com</a>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-shirt"></i>
+                Fashion with elegance and tradition.
+            </p>
+
+        </div>
+
+        <div class="form-container">
+
+            <h2>Customer Enquiry Form</h2>
+
+            <p>Fill in your details below.</p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <label for="customer-name">Customer Name</label>
+
+                <input
+                    type="text"
+                    name="name"
+                    id="customer-name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="customer-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="customer-email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label for="customer-address">Address</label>
+
+                <textarea
+                    name="address"
+                    id="customer-address"
+                    placeholder="Enter your address"
+                    rows="3"
+                    required></textarea>
+
+                <label for="customer-requirements">Your Requirements</label>
+
+                <textarea
+                    name="requirements"
+                    id="customer-requirements"
+                    placeholder="Describe your requirements"
+                    rows="4"
+                    required></textarea>
+
+                <label for="customer-design">Select Designs</label>
+
+                <select name="design" id="customer-design" required>
+                    <option value="">Choose a design</option>
+                    <option>Sarees</option>
+                    <option>Kurtis</option>
+                    <option>Lehengas</option>
+                    <option>Blouses</option>
+                    <option>Dresses</option>
+                    <option>Custom Designs</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="customer-reference">Upload Reference Pictures</label>
+
+                <input
+                    type="file"
+                    id="customer-reference"
+                    name="reference"
+                    accept="image/*"
+                    multiple>
+
+                <button type="submit">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+            <p id="form-message" aria-live="polite"></p>
+
+            <h3>Follow Us</h3>
+
+            <a href="https://www.instagram.com/"
+               class="external-link"
+               target="_blank"
+               rel="noopener">
+                <i class="fa-brands fa-instagram"></i>
+                Instagram
             </a>
+
+            <a href="https://www.linkedin.com/"
+               class="external-link"
+               target="_blank"
+               rel="noopener">
+                <i class="fa-brands fa-linkedin"></i>
+                LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            &copy; <span id="current-year"></span> VASTRA.
+            All rights Reserved
         </p>
-    </div>
 
-    <div class="form-container">
-        <h2>Customer Enquiry Form</h2>
-        <p>Fill in your details below.</p>
-
-        <form action="#" method="post"
-              enctype="multipart/form-data">
-
-            <label>Customer Name</label>
-            <input type="text" name="name"
-                   id="Customer-name"
-                   placeholder="Enter your name" required>
-            <label for="Customer-email">Email Address</label>
-            <input type="email"
-            id="Customer-email"
-            name="email"
-            placeholder="enter your email"
-            required>
-
-            <label>Address</label>
-            <textarea name="address"
-                      id="Customer-message"
-                      placeholder="Enter your address"
-                      rows="3" required></textarea>
-
-            <label>Your Requirements</label>
-            <textarea name="requirements"
-                       id="Customer-message"
-                      placeholder="Describe your requirements"
-                      rows="4" required></textarea>
-
-            <label>Select Designs</label>
-            <select name="design" required>
-                <option value="">Choose a design</option>
-                <option>Sarees</option>
-                <option>Kurtis</option>
-                <option>Lehengas</option>
-                <option>Blouses</option>
-                <option>Dresses</option>
-                <option>Custom Designs</option>
-                <option>Other</option>
-            </select>
-
-            <label>Upload Reference Pictures</label>
-            <input type="file" name="reference"
-                   accept="image/*" multiple>
-
-            <button type="submit">Submit Enquiry</button>
-
-        </form>
-        <p id="form-message" aria-live="polite"></p>
-        <h3>Follow Us</h3>
-
-<a href="https://www.instagram.com/"
-   class="external-link"
-   target="_blank"
-   rel="noopener">
-   Instagram
-</a>
-
-<a href="https://www.linkedin.com/"
-   class="external-link"
-   target="_blank"
-   rel="noopener">
-   LinkedIn
-</a>
-    </div>
-
-</section>
-
-    <footer >
-        <p> &copy;<span id="current-year"></span>VASTRA.
-        All rights Reserved</p>
         <a href="#home">Back to top</a>
+
         <h2>VASTRA</h2>
+
         <p>Where Every Stitch Tells a Story</p>
+
         <p>Contact us for more information.</p>
+
     </footer>
 
 </body>
