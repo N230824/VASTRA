@@ -1,23 +1,619 @@
-body{
-    background-color: bisque;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-nav{
-   background-color: transparent;
-   padding: 10px 20px;
+
+html {
+    scroll-behavior: smooth;
 }
-nav ul {
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #151515;
+    color: white;
+}
+
+
+
+
+.header {
+    min-height: 110px;
+    width: 100%;
+    padding: 10px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: absolute;
+    overflow: visible;
+    z-index: 100;
+
+    background: transparent;
+}
+
+
+
+.logo {
+    width:110px;
+    height: 110px;
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    background: #FCE5C9;
+    overflow: visible;
+    flex-shrink: 0;
+    position: relative;
+    border: 2px solid #A47B42;
+    transition: width 0.5s ease,border-radius 0.5s ease,box-shadow 0.5s ease;
+    z-index: 999;
+    
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.5s ease;
+}
+.logo:hover{
+    width: 250px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px rgba(164,123,66,0.4);
+   
+
+}
+.logo:hover img{
+
+    transform: scale(1.05);
+}
+
+
+
+.navbar {
     display: flex;
     align-items: center;
-    gap:25px;
-    padding:30px;
-    list-style: none;
-    margin:0;
+    gap: 30px;
 }
-nav a{
-    font-size: 22px;
-    color: rgb(221, 147, 193);
-    font-family: 'Times New Roman', Times, serif;
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    transition: 0.3s;
 }
-nav li{
+
+.navbar a:hover {
+    color: #D6AE72;
+}
+
+
+
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(20, 10, 15, 0.30),
+            rgba(20, 10, 15, 0.35)
+        ),
+        url("home.jpeg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
     align-items: center;
+
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+
+
+.hero-content {
+    max-width: 900px;
+}
+
+.subtitle {
+    color: #E6C99B;
+    font-size: 13px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: 9px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 35px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #641C25;
+    border-color: #641C25;
+}
+
+
+
+.collections {
+    background-color: #151515;
+    padding: 80px 6%;
+}
+
+.collection-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.collection-heading p {
+    color: #B68A65;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.collection-heading h2 {
+    color: #D6AE72;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 5px;
+}
+
+.collection-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.collection-card {
+    text-align: center;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    background-color: #202020;
+}
+
+.collection-card h3 {
+    color: #D6AE72;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 18px;
+    letter-spacing: 2px;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .collection-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .collection-card img {
+        height: 240px;
+    }
+
+    .collection-heading h2 {
+        font-size: 23px;
+    }
+}
+
+
+.patterns-section {
+    background-color: #1D1717;
+    padding: 80px 6%;
+}
+
+.patterns-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.patterns-heading p {
+    color: #B68A65;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.patterns-heading h2 {
+    color: #D6AE72;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.patterns-heading span {
+    color: #CCCCCC;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.patterns-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.pattern-card {
+    text-align: center;
+    overflow: hidden;
+}
+
+.pattern-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.pattern-card:hover img {
+    transform: scale(1.06);
+}
+
+.pattern-card h3 {
+    color: #D6AE72;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-top: 18px;
+}
+
+@media (max-width: 768px) {
+    .patterns-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pattern-card img {
+        height: 220px;
+    }
+
+    .patterns-heading h2 {
+        font-size: 25px;
+    }
+}
+
+
+
+
+.small-title {
+    color: #B68A65;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.collection-content h2 {
+    color: #D6AE72;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.collection-content p {
+    color: #CCCCCC;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.browse-btn {
+    display: inline-block;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.browse-btn:hover {
+    background: #641C25;
+}
+.fabrics-section{
+    background-color: #1D1717;
+    padding: 80px 6%;
+}
+.fabrics-heading{
+    text-align: center;
+    margin-bottom: 45px;
+}
+.fabrics-heading p{
+    color: #B68A65;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+.fabrics-heading h2{
+    color: #D6AE72;
+    font-family: Georgia,serif;
+    font-size: 34px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+.fabrics-gallery{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+}
+.fabrics-card{
+    text-align: center;
+    overflow: hidden;
+}
+.fabrics-card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.fabrics-card:hover img{
+    transform: scale(1.06);
+}
+.fabrics-card h3{
+    color: #D6AE72;
+    font-family: Georgia,serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-top: 18px;
+}
+@media (max-width: 768px) {
+    .fabrics-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fabrics-card img {
+        height: 220px;
+    }
+
+    .fabrics-heading h2 {
+        font-size: 25px;
+    }
+}
+.contact-section {
+    background-color: #1D1717;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info h1 {
+    font-size: 45px;
+    color: #d6a6b8;
+    margin-bottom: 20px;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: #d1c5cb;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    color: #d6a6b8;
+    margin-bottom: 10px;
+}
+
+.contact-info a {
+    color: #e6b8c8;
+    text-decoration: none;
+}
+
+.form-container {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    background: #211d2d;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+.form-container h2 {
+    color: #e6b8c8;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #f0dce4;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #675568;
+    border-radius: 7px;
+    background: #302a3c;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #d6a6b8;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input[type="file"] {
+    padding: 10px;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #d6a6b8;
+    color: #211d2d;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #f0c6d5;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 30px 5%;
+        gap: 30px;
+    }
+
+    .contact-info,
+    .form-container {
+        width: 100%;
+    }
+}
+
+
+
+
+
+footer p {
+    color: #CCCCCC;
+    line-height: 1.8;
+}
+
+
+
+footer {
+    background: #080707;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .header {
+        height: auto;
+        min-height: 75px;
+        padding: 10px 4%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        letter-spacing: 4px;
+    }
+
+    .hero-content h2 {
+        font-size: 12px;
+    }
+
+    .collections {
+        grid-template-columns: 1fr;
+        padding: 40px 7%;
+    }
+
+    .collection-image img {
+        height: 280px;
+    }
 }
