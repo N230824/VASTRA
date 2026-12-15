@@ -23,6 +23,7 @@
             font-size: 14px;
         }
     </style>
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.17/dist/dotlottie-wc.js" type="module"></script>
 
     <script>
         function showVastraNote() {
@@ -51,7 +52,7 @@
             <a href="#products">PRODUCTS</a>
             <a href="#pricing">PRICING</a>
             <a href="#find">FIND US</a>
-            <a href="#media">MEDIA</a>
+           
         </nav>
 
         <div class="header-actions">
@@ -84,6 +85,9 @@
     </section>
 
     <section class="about-section" id="about">
+        <video class="about-video" autoplay muted loop playsinline>
+    <source src="videos/vastra-background.mp4" type="video/mp4">
+</video>
 
         <h2>Our Story</h2>
 
@@ -263,108 +267,6 @@
 
     </section>
 
-    <section class="media-section" id="media">
-
-        <div class="media-heading">
-            <p>EXPERIENCE THE WORLD OF VASTRA</p>
-            <h2>FASHION & MULTIMEDIA</h2>
-            <p>Discover our fashion inspiration through music and videos.</p>
-        </div>
-
-        <div class="media-container">
-
-            <div class="media-card">
-
-                <h3>
-                    <i class="fa-solid fa-music"></i>
-                    VASTRA Background Music
-                </h3>
-
-                <p>Enjoy music while exploring our fashion collections.</p>
-
-                <audio id="backgroundMusic" controls loop>
-                    <source src="vastra-theme.mp3" type="audio/mpeg">
-                    <source src="vastra-theme.ogg" type="audio/ogg">
-                    Your browser does not support the audio element.
-                </audio>
-
-                <button type="button" id="musicButton">
-                    <i class="fa-solid fa-play"></i>
-                    Music On
-                </button>
-
-            </div>
-
-            <div class="media-card">
-
-                <h3>
-                    <i class="fa-solid fa-video"></i>
-                    VASTRA Fashion Showcase
-                </h3>
-
-                <p>Explore the beauty of traditional and modern fashion.</p>
-
-                <video controls width="100%" poster="images/vastra-video-poster.jpg">
-
-                    <source src="videos/vastra-fashion-showcase.mp4" type="video/mp4">
-                    <source src="videos/vastra-fashion-showcase.webm" type="video/webm">
-
-                    Your browser does not support the video element.
-
-                </video>
-
-            </div>
-
-            <div class="media-card">
-
-                <h3>
-                    <i class="fa-brands fa-youtube"></i>
-                    Fashion Inspiration
-                </h3>
-
-                <p>Watch a fashion and styling video.</p>
-
-                <div class="video-frame">
-
-                    <iframe
-                        src="https://www.youtube.com/embed/VIDEO_ID"
-                        title="Indian Fashion and Styling Video"
-                        loading="lazy"
-                        allowfullscreen>
-                    </iframe>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="media-actions">
-
-            <button type="button" id="welcomeBtn">
-                <i class="fa-solid fa-heart"></i>
-                Welcome Message
-            </button>
-
-            <button type="button" id="preferenceBtn">
-                <i class="fa-solid fa-shirt"></i>
-                Tell Us Your Fashion Preference
-            </button>
-
-            <button type="button" onclick="showVastraNote()">
-                <i class="fa-solid fa-star"></i>
-                About VASTRA
-            </button>
-
-        </div>
-
-        <p id="preference-message" aria-live="polite"></p>
-
-        <p class="task-inline-note" style="letter-spacing: 2px;">
-            ELEGANCE IS WOVEN INTO EVERY THREAD.
-        </p>
-
-    </section>
 
     <section class="find-section" id="find">
 
@@ -473,7 +375,7 @@
                     type="file"
                     id="customer-reference"
                     name="reference"
-                    accept="image/*"
+                    accept="image
                     multiple>
 
                 <button type="submit">
@@ -523,6 +425,10 @@
         <p>Contact us for more information.</p>
 
     </footer>
+    <button id="musicButton">play music</button>
+    <audio id="backgroundMusic" loop>
+    <source src="audio/vastra-theme.mp3" type="audio/mpeg">
+</audio>
 
 </body>
 </html>
