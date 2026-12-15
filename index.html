@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VASTRA | Fashion & Elegance</title>
     <link rel="stylesheet" href="Style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -23,7 +24,17 @@
             <a href="#patterns">PATTERNS</a>
             <a href="#fabrics">FABRICS</a>
             <a href="#contact">CONTACT</a>
+            <a href="#about">ABOUT</a>
+            <a href="#products">PRODUCTS</a>
+            <a href="#pricing">PRICING</a>
+            <a href="#find">FIND US</a>
+
         </nav>
+        <div class="header-actions">
+            <span id="cart-count">Cart (0)</span>
+            <button id="theme-toggle" type="button">Dark Mode</button>
+
+        </div>
 
     </header>
 
@@ -32,6 +43,7 @@
     <section class="hero" id="home">
 
         <div class="hero-content">
+            <p id="greeting"></p>
 
             <p class="subtitle">THE ART OF INDIAN FASHION</p>
 
@@ -50,7 +62,27 @@
         </div>
 
     </section>
+    <section class="about-section" id="about">
+        <h2>Our story</h2>
+        <p> VASTRA celebrates the beauty of Indian fashion .we offer elegant traditional and contemporary  
+            clothing with beatiful fabrics and craftsmanship
+        </p>
+        <h3>Why choose VASTRA?</h3>
+        <ul>
+            <li>premium quality fabrics</li>
+            <li>unique traditional designs</li>
+            <li>elegant and comfortable styles</li>
+            <li>Customised fashion collections</li>
+        </ul>
+        <h3>How it works</h3>
+        <ol>
+            <li> Explore our collections</li>
+            <li>select your favourite design</li>
+            <li>submit your enquiry</li>
+        </ol>
 
+    </section>
+   
 
     
 <section class="collections" id="collections">
@@ -149,6 +181,72 @@
              
         </div>
     </section>
+     <section class="products-section" id="products">
+
+    <div class="products-heading">
+        <h2>Our Products</h2>
+        <p>Discover our exclusive fashion collection.</p>
+    </div>
+
+    <div id="product-container" class="product-grid">
+        
+    </div>
+
+    <p id="cart-message"></p>
+
+</section>
+<section class="pricing-section" id="pricing">
+
+    <h2>Our Pricing</h2>
+
+    <table>
+        <caption>VASTRA Fashion Price List</caption>
+
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Starting Price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Silk Saree</td>
+                <td>Traditional</td>
+                <td>₹2500</td>
+            </tr>
+
+            <tr>
+                <td>Designer Kurti</td>
+                <td>Casual</td>
+                <td>₹1200</td>
+            </tr>
+
+            <tr>
+                <td>Bridal Lehenga</td>
+                <td>Wedding</td>
+                <td>₹15000</td>
+            </tr>
+        </tbody>
+    </table>
+
+</section>
+<section class="find-section" id="find">
+
+    <h2>Find Us</h2>
+
+    <p>Explore our location.</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Vizag&output=embed"
+        title="VASTRA location map"
+        width="100%"
+        height="350"
+        loading="lazy">
+    </iframe>
+
+</section>
     <section class="contact-section" id="contact">
 
     <div class="contact-info">
@@ -174,15 +272,24 @@
 
             <label>Customer Name</label>
             <input type="text" name="name"
+                   id="Customer-name"
                    placeholder="Enter your name" required>
+            <label for="Customer-email">Email Address</label>
+            <input type="email"
+            id="Customer-email"
+            name="email"
+            placeholder="enter your email"
+            required>
 
             <label>Address</label>
             <textarea name="address"
+                      id="Customer-message"
                       placeholder="Enter your address"
                       rows="3" required></textarea>
 
             <label>Your Requirements</label>
             <textarea name="requirements"
+                       id="Customer-message"
                       placeholder="Describe your requirements"
                       rows="4" required></textarea>
 
@@ -205,11 +312,30 @@
             <button type="submit">Submit Enquiry</button>
 
         </form>
+        <p id="form-message" aria-live="polite"></p>
+        <h3>Follow Us</h3>
+
+<a href="https://www.instagram.com/"
+   class="external-link"
+   target="_blank"
+   rel="noopener">
+   Instagram
+</a>
+
+<a href="https://www.linkedin.com/"
+   class="external-link"
+   target="_blank"
+   rel="noopener">
+   LinkedIn
+</a>
     </div>
 
 </section>
 
     <footer >
+        <p> &copy;<span id="current-year"></span>VASTRA.
+        All rights Reserved</p>
+        <a href="#home">Back to top</a>
         <h2>VASTRA</h2>
         <p>Where Every Stitch Tells a Story</p>
         <p>Contact us for more information.</p>
