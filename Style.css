@@ -1111,3 +1111,55 @@ body.dark {
     z-index: -1;
     pointer-events: none;
 }
+#media {
+    background: #1D1717;
+    color: #FFFFFF;
+    padding: 50px 2%;
+    text-align: center;
+    width: 100%;
+}
+
+.media-container {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    width: 100%;
+}
+
+.media-card {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+}
+
+.media-card video,
+.youtube-container {
+    width: 100%;
+    height: 500px;
+}
+
+.youtube-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.media-card video {
+    display: block;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .media-card video,
+    .youtube-container {
+        height: 280px;
+    }
+}
